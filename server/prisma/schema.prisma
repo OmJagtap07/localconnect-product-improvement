@@ -20,10 +20,20 @@ model Issue {
   createdAt   DateTime @default(now())
 }
 
-model Task {
+model Event {
   id          Int      @id @default(autoincrement())
   title       String
-  assignedTo  String
-  status      String   @default("PENDING")
+  description String
+  date        DateTime
+  location    String
+  createdAt   DateTime @default(now())
+}
+
+model Resource {
+  id          Int      @id @default(autoincrement())
+  title       String
+  description String
+  contactInfo String
+  isAvailable Boolean  @default(true)
   createdAt   DateTime @default(now())
 }

@@ -4,7 +4,8 @@ require('dotenv').config();
 
 const postsRoutes = require('./routes/posts');
 const issuesRoutes = require('./routes/issues');
-const tasksRoutes = require('./routes/tasks');
+const eventsRoutes = require('./routes/events');
+const resourcesRoutes = require('./routes/resources');
 const metricsRoutes = require('./routes/metrics');
 
 const app = express();
@@ -15,7 +16,8 @@ app.use(express.json());
 
 app.use('/posts', postsRoutes);
 app.use('/issues', issuesRoutes);
-app.use('/tasks', tasksRoutes);
+app.use('/events', eventsRoutes);
+app.use('/resources', resourcesRoutes);
 app.use('/metrics', metricsRoutes);
 
 app.get('/', (req, res) => {
