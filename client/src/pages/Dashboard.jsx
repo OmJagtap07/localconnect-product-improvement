@@ -5,8 +5,8 @@ const Dashboard = () => {
   const [metrics, setMetrics] = useState({
     totalPosts: 0,
     totalIssues: 0,
-    tasksCompleted: 0,
-    activityScore: 0
+    totalEvents: 0,
+    totalResources: 0
   });
 
   useEffect(() => {
@@ -23,13 +23,13 @@ const Dashboard = () => {
 
   return (
     <div>
-      <div className="hero-section" style={{marginBottom: '3rem'}}>
-        <h1 className="page-title" style={{marginBottom: '0.5rem'}}>Welcome to LocalConnect</h1>
-        <p className="card-description" style={{fontSize: '1.2rem'}}>Your neighborhood's digital hub for staying connected and productive.</p>
+      <div className="hero-section" style={{ marginBottom: '3rem' }}>
+        <h1 className="page-title" style={{ marginBottom: '0.5rem' }}>Welcome to LocalConnect</h1>
+        <p className="card-description" style={{ fontSize: '1.2rem' }}>Your neighborhood's digital hub for staying connected and productive.</p>
       </div>
-      
+
       <div className="card">
-        <h2 className="card-title" style={{marginBottom: '1.5rem'}}>Community Activity Overview</h2>
+        <h2 className="card-title" style={{ marginBottom: '1.5rem' }}>Community Activity Overview</h2>
         <div className="metrics-grid">
           <div className="metric-card">
             <span className="metric-value">{metrics.totalPosts}</span>
@@ -40,18 +40,18 @@ const Dashboard = () => {
             <span className="metric-label">Issues Reported</span>
           </div>
           <div className="metric-card">
-            <span className="metric-value">{metrics.tasksCompleted}</span>
-            <span className="metric-label">Tasks Completed</span>
+            <span className="metric-value">{metrics.totalEvents}</span>
+            <span className="metric-label">Events Planned</span>
           </div>
           <div className="metric-card">
-            <span className="metric-value">{metrics.activityScore}</span>
-            <span className="metric-label">Activity Score</span>
+            <span className="metric-value">{metrics.totalResources}</span>
+            <span className="metric-label">Shared Resources</span>
           </div>
         </div>
       </div>
       <div className="card">
         <h2 className="card-title">Project Status</h2>
-        <p className="card-description">This dashboard provides a high-level overview of our community productivity and engagement metrics.</p>
+        <p className="card-description">This dashboard provides a high-level overview of our community engagement and shared resources.</p>
       </div>
     </div>
   );
